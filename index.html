@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Travello helps you discover beautiful destinations and plan your next journey.">
+  <title>Travello</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Poppins:wght@300;400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="site-header" id="header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#home" class="logo" aria-label="Travello home">
+        <i class="fa-solid fa-compass logo-icon" aria-hidden="true"></i>
+        <span class="logo-text" aria-hidden="true"><span class="logo-t">T</span>ravello</span>
+      </a>
+
+      <button type="button" class="menu-toggle" aria-label="Open menu" aria-controls="nav-menu" aria-expanded="false">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#destinations" class="nav-link">Destinations</a></li>
+          <li><a href="#experiences" class="nav-link">Experiences</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+        </ul>
+        <a href="#plan-trip" class="btn btn-primary nav-cta">Plan Your Trip</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <h1 class="hero-title" id="hero-title">Explore Beyond Limits.</h1>
+        <p class="hero-text">
+          From turquoise lakes to ancient temples, discover places that stay with you
+          long after you return home. Your next great story starts here.
+        </p>
+        <div class="hero-actions">
+          <a href="#destinations" class="btn btn-primary">Explore Destinations</a>
+          <a href="#experiences" class="btn btn-secondary">Discover More</a>
+        </div>
+      </div>
+
+      <figure class="hero-media">
+        <img
+          class="hero-image"
+          src="images/hero.jpeg"
+          alt="Scenic mountain lake surrounded by forest and rocky peaks">
+      </figure>
+    </section>
+
+    <!-- Popular Destinations -->
+    <section class="destinations section" id="destinations" aria-labelledby="destinations-title">
+      <div class="section-header">
+        <h2 class="section-title" id="destinations-title">Popular Destinations</h2>
+      </div>
+
+      <div class="destination-grid">
+        <article class="destination-card">
+          <img
+            class="destination-image"
+            src="images/bali.jpeg"
+            alt="Green rice terraces in Bali"
+            loading="lazy">
+          <div class="destination-info">
+            <h3 class="destination-name">Bali</h3>
+            <p class="destination-description">Lush rice terraces, peaceful temples and warm island beaches.</p>
+            <div class="destination-bottom">
+              <p class="destination-price">
+                ₹24,999 <span>/ person</span>
+              </p>
+              
+              <a href="#plan-trip" class="destination-link">
+                Explore Bali <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <img
+            class="destination-image"
+            src="images/switzerland.jpeg"
+            alt="Snowy Alpine mountains and a lake in Switzerland"
+            loading="lazy">
+          <div class="destination-info">
+            <h3 class="destination-name">Switzerland</h3>
+            <p class="destination-description">Snowy Alpine peaks, mirror-like lakes and scenic mountain railways.</p>
+
+            <div class="destination-bottom">
+              <p class="destination-price">
+                ₹49,999 <span>/ person</span>
+              </p>
+              
+              <a href="#plan-trip" class="destination-link">
+                Explore Switzerland <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <img
+            class="destination-image"
+            src="images/japan.jpeg"
+            alt="Japanese pagoda with Mount Fuji in the background"
+            loading="lazy">
+          <div class="destination-info">
+            <h3 class="destination-name">Japan</h3>
+            <p class="destination-description">Timeless traditions, lively cities and the beauty of Mount Fuji.</p>
+            <div class="destination-bottom">
+              <p class="destination-price">
+                ₹39,999 <span>/ person</span>
+              </p>
+              
+              <a href="#plan-trip" class="destination-link">
+                Explore Japan <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experiences -->
+    <section class="experiences section" id="experiences" aria-labelledby="experiences-title">
+      <div class="section-header">
+        <h2 class="section-title" id="experiences-title">Experiences</h2>
+        <p class="section-description">Choose the kind of adventure that suits you best.</p>
+      </div>
+
+      <div class="experience-grid">
+        <article class="experience-card">
+          <i class="fa-solid fa-mountain experience-icon" aria-hidden="true"></i>
+          <h3 class="experience-title">Mountain Adventures</h3>
+          <p class="experience-description">Hike high trails, breathe crisp air and wake up to breathtaking summit views.</p>
+        </article>
+
+        <article class="experience-card">
+          <i class="fa-solid fa-umbrella-beach experience-icon" aria-hidden="true"></i>
+          <h3 class="experience-title">Beach Escapes</h3>
+          <p class="experience-description">Unwind on soft sands, swim in clear waters and enjoy golden sunsets.</p>
+        </article>
+
+        <article class="experience-card">
+          <i class="fa-solid fa-landmark experience-icon" aria-hidden="true"></i>
+          <h3 class="experience-title">Cultural Discoveries</h3>
+          <p class="experience-description">Explore historic sites, taste local food and learn age-old traditions.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Why Choose Travello -->
+    <section class="why-us section" id="about" aria-labelledby="about-title">
+      <div class="section-header">
+        <h2 class="section-title" id="about-title">Why Choose Travello</h2>
+        <p class="section-description">We make it simple to go from daydream to departure.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-item">
+          <i class="fa-solid fa-map-location-dot feature-icon" aria-hidden="true"></i>
+          <h3 class="feature-title">Unique Destinations</h3>
+          <p class="feature-description">Discover well-loved favourites alongside places off the usual path.</p>
+        </article>
+
+        <article class="feature-item">
+          <i class="fa-solid fa-route feature-icon" aria-hidden="true"></i>
+          <h3 class="feature-title">Easy Trip Planning</h3>
+          <p class="feature-description">Clear ideas and simple guidance help you plan without the stress.</p>
+        </article>
+
+        <article class="feature-item">
+          <i class="fa-solid fa-camera-retro feature-icon" aria-hidden="true"></i>
+          <h3 class="feature-title">Memorable Experiences</h3>
+          <p class="feature-description">Journeys designed around moments you will want to remember.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Call To Action -->
+    <section class="cta section" id="plan-trip" aria-labelledby="cta-title">
+      <div class="cta-content">
+        <h2 class="cta-title" id="cta-title">Ready for Your Next Journey?</h2>
+        <p class="cta-text">The world is waiting. Pick a destination and take the first step today.</p>
+        <a href="#destinations" class="btn btn-accent">Start Exploring</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="footer-brand">
+      <a href="#home" class="logo" aria-label="Travello home">
+        <i class="fa-solid fa-compass logo-icon" aria-hidden="true"></i>
+        <span class="logo-text" aria-hidden="true"><span class="logo-t">T</span>ravello</span>
+      </a>
+      <p class="footer-tagline">Explore beyond limits.</p>
+    </div>
+
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#experiences">Experiences</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+
+    <ul class="social-links">
+      <li>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+        </a>
+      </li>
+      <li>
+        <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X">
+          <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+          <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+        </a>
+      </li>
+    </ul>
+
+    <p class="copyright">&copy; 2026 Travello. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
